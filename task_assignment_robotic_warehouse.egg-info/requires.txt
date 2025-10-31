@@ -1,0 +1,4 @@
+numpy
+gymnasium
+networkx
+matplotlib
