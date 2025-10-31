@@ -1,0 +1,46 @@
+[2.687s] Invoking command in '/mnt/c/Users/lenovo/Desktop/warehouse/src/warehouse_sim': PYTHONPATH=/mnt/c/Users/lenovo/Desktop/warehouse/build/warehouse_sim/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/mnt/c/Users/lenovo/Desktop/warehouse/install/warehouse_sim/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/warehouse_sim build --build-base /mnt/c/Users/lenovo/Desktop/warehouse/build/warehouse_sim/build install --record /mnt/c/Users/lenovo/Desktop/warehouse/build/warehouse_sim/install.log --single-version-externally-managed install_data
+[3.999s] running egg_info
+[4.061s] writing ../../build/warehouse_sim/warehouse_sim.egg-info/PKG-INFO
+[4.096s] writing dependency_links to ../../build/warehouse_sim/warehouse_sim.egg-info/dependency_links.txt
+[4.109s] writing entry points to ../../build/warehouse_sim/warehouse_sim.egg-info/entry_points.txt
+[4.120s] writing requirements to ../../build/warehouse_sim/warehouse_sim.egg-info/requires.txt
+[4.129s] writing top-level names to ../../build/warehouse_sim/warehouse_sim.egg-info/top_level.txt
+[4.313s] reading manifest file '../../build/warehouse_sim/warehouse_sim.egg-info/SOURCES.txt'
+[4.502s] writing manifest file '../../build/warehouse_sim/warehouse_sim.egg-info/SOURCES.txt'
+[4.504s] running build
+[4.505s] running build_py
+[4.542s] copying warehouse_sim/dataLogger.py -> /mnt/c/Users/lenovo/Desktop/warehouse/build/warehouse_sim/build/lib/warehouse_sim
+[4.591s] copying warehouse_sim/env_node.py -> /mnt/c/Users/lenovo/Desktop/warehouse/build/warehouse_sim/build/lib/warehouse_sim
+[4.637s] copying warehouse_sim/heuristic_agent.py -> /mnt/c/Users/lenovo/Desktop/warehouse/build/warehouse_sim/build/lib/warehouse_sim
+[4.687s] copying warehouse_sim/path_planner.py -> /mnt/c/Users/lenovo/Desktop/warehouse/build/warehouse_sim/build/lib/warehouse_sim
+[4.741s] copying warehouse_sim/rl_env.py -> /mnt/c/Users/lenovo/Desktop/warehouse/build/warehouse_sim/build/lib/warehouse_sim
+[4.788s] copying warehouse_sim/rl_trainer.py -> /mnt/c/Users/lenovo/Desktop/warehouse/build/warehouse_sim/build/lib/warehouse_sim
+[4.832s] copying warehouse_sim/robot_node.py -> /mnt/c/Users/lenovo/Desktop/warehouse/build/warehouse_sim/build/lib/warehouse_sim
+[4.879s] copying warehouse_sim/scheduler_node.py -> /mnt/c/Users/lenovo/Desktop/warehouse/build/warehouse_sim/build/lib/warehouse_sim
+[4.926s] copying warehouse_sim/utils.py -> /mnt/c/Users/lenovo/Desktop/warehouse/build/warehouse_sim/build/lib/warehouse_sim
+[4.970s] copying warehouse_sim/viewer_node.py -> /mnt/c/Users/lenovo/Desktop/warehouse/build/warehouse_sim/build/lib/warehouse_sim
+[5.020s] copying warehouse_sim/warehouse_viewer.py -> /mnt/c/Users/lenovo/Desktop/warehouse/build/warehouse_sim/build/lib/warehouse_sim
+[5.083s] copying warehouse_sim/__init__.py -> /mnt/c/Users/lenovo/Desktop/warehouse/build/warehouse_sim/build/lib/warehouse_sim
+[5.122s] running install
+[5.131s] running install_lib
+[5.988s] running install_data
+[6.031s] copying resource/warehouse_sim -> /mnt/c/Users/lenovo/Desktop/warehouse/install/warehouse_sim/share/ament_index/resource_index/packages
+[6.088s] copying package.xml -> /mnt/c/Users/lenovo/Desktop/warehouse/install/warehouse_sim/share/warehouse_sim
+[6.140s] copying launch/launch.py -> /mnt/c/Users/lenovo/Desktop/warehouse/install/warehouse_sim/share/warehouse_sim/launch
+[6.188s] copying launch/launch2.py -> /mnt/c/Users/lenovo/Desktop/warehouse/install/warehouse_sim/share/warehouse_sim/launch
+[6.245s] copying config/layout.json -> /mnt/c/Users/lenovo/Desktop/warehouse/install/warehouse_sim/share/warehouse_sim/config
+[6.281s] running install_egg_info
+[6.330s] removing '/mnt/c/Users/lenovo/Desktop/warehouse/install/warehouse_sim/lib/python3.10/site-packages/warehouse_sim-0.0.0-py3.10.egg-info' (and everything under it)
+[6.435s] Copying ../../build/warehouse_sim/warehouse_sim.egg-info to /mnt/c/Users/lenovo/Desktop/warehouse/install/warehouse_sim/lib/python3.10/site-packages/warehouse_sim-0.0.0-py3.10.egg-info
+[6.857s] running install_scripts
+[6.988s] Installing dataLogger script to /mnt/c/Users/lenovo/Desktop/warehouse/install/warehouse_sim/lib/warehouse_sim
+[7.014s] Installing env_node script to /mnt/c/Users/lenovo/Desktop/warehouse/install/warehouse_sim/lib/warehouse_sim
+[7.036s] Installing path_planner script to /mnt/c/Users/lenovo/Desktop/warehouse/install/warehouse_sim/lib/warehouse_sim
+[7.053s] Installing rl_env script to /mnt/c/Users/lenovo/Desktop/warehouse/install/warehouse_sim/lib/warehouse_sim
+[7.071s] Installing rl_trainer script to /mnt/c/Users/lenovo/Desktop/warehouse/install/warehouse_sim/lib/warehouse_sim
+[7.094s] Installing robot_node script to /mnt/c/Users/lenovo/Desktop/warehouse/install/warehouse_sim/lib/warehouse_sim
+[7.115s] Installing scheduler_node script to /mnt/c/Users/lenovo/Desktop/warehouse/install/warehouse_sim/lib/warehouse_sim
+[7.135s] Installing viewer_node script to /mnt/c/Users/lenovo/Desktop/warehouse/install/warehouse_sim/lib/warehouse_sim
+[7.153s] Installing warehouse_viewer script to /mnt/c/Users/lenovo/Desktop/warehouse/install/warehouse_sim/lib/warehouse_sim
+[7.180s] writing list of installed files to '/mnt/c/Users/lenovo/Desktop/warehouse/build/warehouse_sim/install.log'
+[7.233s] Invoked command in '/mnt/c/Users/lenovo/Desktop/warehouse/src/warehouse_sim' returned '0': PYTHONPATH=/mnt/c/Users/lenovo/Desktop/warehouse/build/warehouse_sim/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/mnt/c/Users/lenovo/Desktop/warehouse/install/warehouse_sim/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/warehouse_sim build --build-base /mnt/c/Users/lenovo/Desktop/warehouse/build/warehouse_sim/build install --record /mnt/c/Users/lenovo/Desktop/warehouse/build/warehouse_sim/install.log --single-version-externally-managed install_data

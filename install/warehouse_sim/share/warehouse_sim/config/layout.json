@@ -1,0 +1,14 @@
+{
+  "width": 1000,
+  "height": 600,
+  "home_zones": [
+    {"id": 0, "pos": [50, 300]},
+    {"id": 1, "pos": [950, 300]}
+  ],
+  "machines": [
+    {"id": 0, "pos": [250, 150], "status": "idle"},
+    {"id": 1, "pos": [750, 150], "status": "idle"},
+    {"id": 2, "pos": [250, 450], "status": "idle"},
+    {"id": 3, "pos": [750, 450], "status": "idle"}
+  ]
+}

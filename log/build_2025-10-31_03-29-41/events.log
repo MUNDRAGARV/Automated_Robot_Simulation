@@ -1,0 +1,126 @@
+[0.000000] (-) TimerEvent: {}
+[0.000923] (warehouse_sim) JobQueued: {'identifier': 'warehouse_sim', 'dependencies': OrderedDict()}
+[0.001792] (warehouse_sim) JobStarted: {'identifier': 'warehouse_sim'}
+[0.098277] (-) TimerEvent: {}
+[0.202036] (-) TimerEvent: {}
+[0.304031] (-) TimerEvent: {}
+[0.405077] (-) TimerEvent: {}
+[0.511841] (-) TimerEvent: {}
+[0.618558] (-) TimerEvent: {}
+[0.719525] (-) TimerEvent: {}
+[0.821320] (-) TimerEvent: {}
+[0.924656] (-) TimerEvent: {}
+[1.028000] (-) TimerEvent: {}
+[1.131042] (-) TimerEvent: {}
+[1.234424] (-) TimerEvent: {}
+[1.337197] (-) TimerEvent: {}
+[1.438462] (-) TimerEvent: {}
+[1.539849] (-) TimerEvent: {}
+[1.640799] (-) TimerEvent: {}
+[1.741920] (-) TimerEvent: {}
+[1.849754] (-) TimerEvent: {}
+[1.966632] (-) TimerEvent: {}
+[2.075738] (-) TimerEvent: {}
+[2.185073] (-) TimerEvent: {}
+[2.293465] (-) TimerEvent: {}
+[2.394838] (-) TimerEvent: {}
+[2.501545] (-) TimerEvent: {}
+[2.603021] (-) TimerEvent: {}
+[2.663685] (warehouse_sim) Command: {'cmd': ['/usr/bin/python3', '-W', 'ignore:setup.py install is deprecated', '-W', 'ignore:easy_install command is deprecated', 'setup.py', 'egg_info', '--egg-base', '../../build/warehouse_sim', 'build', '--build-base', '/mnt/c/Users/lenovo/Desktop/warehouse/build/warehouse_sim/build', 'install', '--record', '/mnt/c/Users/lenovo/Desktop/warehouse/build/warehouse_sim/install.log', '--single-version-externally-managed', 'install_data'], 'cwd': '/mnt/c/Users/lenovo/Desktop/warehouse/src/warehouse_sim', 'env': {'PYTHON_BASIC_REPL': '1', 'LESSOPEN': '| /usr/bin/lesspipe %s', 'USER': 'garv', 'GIT_ASKPASS': '/home/garv/.vscode-server/bin/7d842fb85a0275a4a8e4d7e040d2625abbf7f084/extensions/git/dist/askpass.sh', 'SHLVL': '2', 'LD_LIBRARY_PATH': '/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib', 'HOME': '/home/garv', 'TERM_PROGRAM_VERSION': '1.105.1', 'VSCODE_IPC_HOOK_CLI': '/run/user/1000/vscode-ipc-4872c670-e4d0-422f-87d1-9ef31277ec53.sock', 'ROS_PYTHON_VERSION': '3', 'VSCODE_GIT_ASKPASS_MAIN': '/home/garv/.vscode-server/bin/7d842fb85a0275a4a8e4d7e040d2625abbf7f084/extensions/git/dist/askpass-main.js', 'VSCODE_GIT_ASKPASS_NODE': '/home/garv/.vscode-server/bin/7d842fb85a0275a4a8e4d7e040d2625abbf7f084/node', 'PYDEVD_DISABLE_FILE_VALIDATION': '1', 'BUNDLED_DEBUGPY_PATH': '/home/garv/.vscode-server/extensions/ms-python.debugpy-2025.14.1-linux-x64/bundled/libs/debugpy', 'VSCODE_PYTHON_AUTOACTIVATE_GUARD': '1', 'DBUS_SESSION_BUS_ADDRESS': 'unix:path=/run/user/1000/bus', 'COLORTERM': 'truecolor', 'WSL_DISTRO_NAME': 'Ubuntu-22.04', 'WAYLAND_DISPLAY': 'wayland-0', 'COLCON_PREFIX_PATH': '/home/garv/factory_ws/install', 'ROS_DISTRO': 'humble', 'LOGNAME': 'garv', 'NAME': 'Code', 'WSL_INTEROP': '/run/WSL/7886_interop', 'PULSE_SERVER': 'unix:/mnt/wslg/PulseServer', '_': '/usr/bin/colcon', 'ROS_VERSION': '2', 'TERM': 'xterm-256color', 'ROS_LOCALHOST_ONLY': '0', 'PATH': '/home/garv/.vscode-server/bin/7d842fb85a0275a4a8e4d7e040d2625abbf7f084/bin/remote-cli:/home/garv/.local/bin:/opt/ros/humble/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/usr/lib/wsl/lib:/mnt/c/WINDOWS/system32:/mnt/c/WINDOWS:/mnt/c/WINDOWS/System32/Wbem:/mnt/c/WINDOWS/System32/WindowsPowerShell/v1.0/:/mnt/c/WINDOWS/System32/OpenSSH/:/mnt/c/Users/lenovo/Desktop/Code/C++/tools/mingw64/bin:/mnt/c/Program Files/Git/cmd:/mnt/c/Program Files/Git/mingw64/bin:/mnt/c/Program Files/Git/usr/bin:/mnt/c/FLUTTER SRC/flutter_windows_3.10.0-stable/flutter/bin:/mnt/c/Program Files/dotnet/:/mnt/c/Program Files/MATLAB/R2024b/runtime/win64:/mnt/c/Program Files/MATLAB/R2024b/bin:/mnt/c/Program Files/MATLAB/R2023b/runtime/win64:/mnt/c/Program Files/MATLAB/R2023b/bin:/mnt/c/Users/lenovo/AppData/Local/Programs/Python/Python310/Scripts/:/mnt/c/Users/lenovo/AppData/Local/Programs/Python/Python310/:/mnt/c/Users/lenovo/AppData/Local/Microsoft/WindowsApps:/mnt/c/Users/lenovo/AppData/Local/Programs/Microsoft VS Code/bin:/mnt/c/FLUTTER SRC/bin:/mnt/c/Users/lenovo/.dotnet/tools:/mnt/c/Users/lenovo/AppData/Local/Programs/Ollama:/snap/bin:/home/garv/.vscode-server/extensions/ms-python.debugpy-2025.14.1-linux-x64/bundled/scripts/noConfigScripts', 'XDG_RUNTIME_DIR': '/run/user/1000/', 'DISPLAY': ':0', 'VSCODE_DEBUGPY_ADAPTER_ENDPOINTS': '/home/garv/.vscode-server/extensions/ms-python.debugpy-2025.14.1-linux-x64/.noConfigDebugAdapterEndpoints/endpoint-de2a5ede1b0cd9c7.txt', 'LANG': 'C.UTF-8', 'PYTHONSTARTUP': '/home/garv/.vscode-server/data/User/workspaceStorage/7d720e9e59d477c904415bee7369e72e/ms-python.python/pythonrc.py', 'LS_COLORS': 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:', 'VSCODE_GIT_IPC_HANDLE': '/run/user/1000/vscode-git-7b082ca65a.sock', 'TERM_PROGRAM': 'vscode', 'AMENT_PREFIX_PATH': '/home/garv/factory_ws/install/factory:/opt/ros/humble', 'SHELL': '/bin/bash', 'LESSCLOSE': '/usr/bin/lesspipe %s %s', 'VSCODE_GIT_ASKPASS_EXTRA_ARGS': '', 'PWD': '/mnt/c/Users/lenovo/Desktop/warehouse/build/warehouse_sim', 'TURTLEBOT3_MODEL': 'burger', 'XDG_DATA_DIRS': '/usr/local/share:/usr/share:/var/lib/snapd/desktop', 'PYTHONPATH': '/mnt/c/Users/lenovo/Desktop/warehouse/build/warehouse_sim/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/mnt/c/Users/lenovo/Desktop/warehouse/install/warehouse_sim/lib/python3.10/site-packages:/home/garv/factory_ws/build/factory:/home/garv/factory_ws/install/factory/lib/python3.10/site-packages:/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages', 'COLCON': '1', 'WSL2_GUI_APPS_ENABLED': '1', 'HOSTTYPE': 'x86_64', 'WSLENV': 'ELECTRON_RUN_AS_NODE/w:'}, 'shell': False}
+[2.703316] (-) TimerEvent: {}
+[2.803969] (-) TimerEvent: {}
+[2.904827] (-) TimerEvent: {}
+[3.006326] (-) TimerEvent: {}
+[3.107669] (-) TimerEvent: {}
+[3.208857] (-) TimerEvent: {}
+[3.309838] (-) TimerEvent: {}
+[3.411367] (-) TimerEvent: {}
+[3.512153] (-) TimerEvent: {}
+[3.613846] (-) TimerEvent: {}
+[3.715191] (-) TimerEvent: {}
+[3.815916] (-) TimerEvent: {}
+[3.918855] (-) TimerEvent: {}
+[3.999114] (warehouse_sim) StdoutLine: {'line': b'running egg_info\n'}
+[4.019325] (-) TimerEvent: {}
+[4.061904] (warehouse_sim) StdoutLine: {'line': b'writing ../../build/warehouse_sim/warehouse_sim.egg-info/PKG-INFO\n'}
+[4.097134] (warehouse_sim) StdoutLine: {'line': b'writing dependency_links to ../../build/warehouse_sim/warehouse_sim.egg-info/dependency_links.txt\n'}
+[4.109570] (warehouse_sim) StdoutLine: {'line': b'writing entry points to ../../build/warehouse_sim/warehouse_sim.egg-info/entry_points.txt\n'}
+[4.119467] (-) TimerEvent: {}
+[4.120877] (warehouse_sim) StdoutLine: {'line': b'writing requirements to ../../build/warehouse_sim/warehouse_sim.egg-info/requires.txt\n'}
+[4.129467] (warehouse_sim) StdoutLine: {'line': b'writing top-level names to ../../build/warehouse_sim/warehouse_sim.egg-info/top_level.txt\n'}
+[4.222110] (-) TimerEvent: {}
+[4.314382] (warehouse_sim) StdoutLine: {'line': b"reading manifest file '../../build/warehouse_sim/warehouse_sim.egg-info/SOURCES.txt'\n"}
+[4.322740] (-) TimerEvent: {}
+[4.430013] (-) TimerEvent: {}
+[4.494998] (warehouse_sim) StdoutLine: {'line': b"writing manifest file '../../build/warehouse_sim/warehouse_sim.egg-info/SOURCES.txt'\n"}
+[4.504568] (warehouse_sim) StdoutLine: {'line': b'running build\n'}
+[4.506506] (warehouse_sim) StdoutLine: {'line': b'running build_py\n'}
+[4.530422] (-) TimerEvent: {}
+[4.542809] (warehouse_sim) StdoutLine: {'line': b'copying warehouse_sim/dataLogger.py -> /mnt/c/Users/lenovo/Desktop/warehouse/build/warehouse_sim/build/lib/warehouse_sim\n'}
+[4.591929] (warehouse_sim) StdoutLine: {'line': b'copying warehouse_sim/env_node.py -> /mnt/c/Users/lenovo/Desktop/warehouse/build/warehouse_sim/build/lib/warehouse_sim\n'}
+[4.632186] (-) TimerEvent: {}
+[4.638187] (warehouse_sim) StdoutLine: {'line': b'copying warehouse_sim/heuristic_agent.py -> /mnt/c/Users/lenovo/Desktop/warehouse/build/warehouse_sim/build/lib/warehouse_sim\n'}
+[4.688158] (warehouse_sim) StdoutLine: {'line': b'copying warehouse_sim/path_planner.py -> /mnt/c/Users/lenovo/Desktop/warehouse/build/warehouse_sim/build/lib/warehouse_sim\n'}
+[4.735917] (-) TimerEvent: {}
+[4.742241] (warehouse_sim) StdoutLine: {'line': b'copying warehouse_sim/rl_env.py -> /mnt/c/Users/lenovo/Desktop/warehouse/build/warehouse_sim/build/lib/warehouse_sim\n'}
+[4.789498] (warehouse_sim) StdoutLine: {'line': b'copying warehouse_sim/rl_trainer.py -> /mnt/c/Users/lenovo/Desktop/warehouse/build/warehouse_sim/build/lib/warehouse_sim\n'}
+[4.832880] (warehouse_sim) StdoutLine: {'line': b'copying warehouse_sim/robot_node.py -> /mnt/c/Users/lenovo/Desktop/warehouse/build/warehouse_sim/build/lib/warehouse_sim\n'}
+[4.836181] (-) TimerEvent: {}
+[4.880283] (warehouse_sim) StdoutLine: {'line': b'copying warehouse_sim/scheduler_node.py -> /mnt/c/Users/lenovo/Desktop/warehouse/build/warehouse_sim/build/lib/warehouse_sim\n'}
+[4.927062] (warehouse_sim) StdoutLine: {'line': b'copying warehouse_sim/utils.py -> /mnt/c/Users/lenovo/Desktop/warehouse/build/warehouse_sim/build/lib/warehouse_sim\n'}
+[4.936433] (-) TimerEvent: {}
+[4.971369] (warehouse_sim) StdoutLine: {'line': b'copying warehouse_sim/viewer_node.py -> /mnt/c/Users/lenovo/Desktop/warehouse/build/warehouse_sim/build/lib/warehouse_sim\n'}
+[5.020586] (warehouse_sim) StdoutLine: {'line': b'copying warehouse_sim/warehouse_viewer.py -> /mnt/c/Users/lenovo/Desktop/warehouse/build/warehouse_sim/build/lib/warehouse_sim\n'}
+[5.037867] (-) TimerEvent: {}
+[5.084035] (warehouse_sim) StdoutLine: {'line': b'copying warehouse_sim/__init__.py -> /mnt/c/Users/lenovo/Desktop/warehouse/build/warehouse_sim/build/lib/warehouse_sim\n'}
+[5.123126] (warehouse_sim) StdoutLine: {'line': b'running install\n'}
+[5.131736] (warehouse_sim) StdoutLine: {'line': b'running install_lib\n'}
+[5.138311] (-) TimerEvent: {}
+[5.239330] (-) TimerEvent: {}
+[5.340428] (-) TimerEvent: {}
+[5.444984] (-) TimerEvent: {}
+[5.547741] (-) TimerEvent: {}
+[5.650090] (-) TimerEvent: {}
+[5.751396] (-) TimerEvent: {}
+[5.855055] (-) TimerEvent: {}
+[5.956225] (-) TimerEvent: {}
+[5.988948] (warehouse_sim) StdoutLine: {'line': b'running install_data\n'}
+[6.032591] (warehouse_sim) StdoutLine: {'line': b'copying resource/warehouse_sim -> /mnt/c/Users/lenovo/Desktop/warehouse/install/warehouse_sim/share/ament_index/resource_index/packages\n'}
+[6.058258] (-) TimerEvent: {}
+[6.089340] (warehouse_sim) StdoutLine: {'line': b'copying package.xml -> /mnt/c/Users/lenovo/Desktop/warehouse/install/warehouse_sim/share/warehouse_sim\n'}
+[6.141526] (warehouse_sim) StdoutLine: {'line': b'copying launch/launch.py -> /mnt/c/Users/lenovo/Desktop/warehouse/install/warehouse_sim/share/warehouse_sim/launch\n'}
+[6.158665] (-) TimerEvent: {}
+[6.188922] (warehouse_sim) StdoutLine: {'line': b'copying launch/launch2.py -> /mnt/c/Users/lenovo/Desktop/warehouse/install/warehouse_sim/share/warehouse_sim/launch\n'}
+[6.246166] (warehouse_sim) StdoutLine: {'line': b'copying config/layout.json -> /mnt/c/Users/lenovo/Desktop/warehouse/install/warehouse_sim/share/warehouse_sim/config\n'}
+[6.259715] (-) TimerEvent: {}
+[6.281832] (warehouse_sim) StdoutLine: {'line': b'running install_egg_info\n'}
+[6.330904] (warehouse_sim) StdoutLine: {'line': b"removing '/mnt/c/Users/lenovo/Desktop/warehouse/install/warehouse_sim/lib/python3.10/site-packages/warehouse_sim-0.0.0-py3.10.egg-info' (and everything under it)\n"}
+[6.359893] (-) TimerEvent: {}
+[6.435764] (warehouse_sim) StdoutLine: {'line': b'Copying ../../build/warehouse_sim/warehouse_sim.egg-info to /mnt/c/Users/lenovo/Desktop/warehouse/install/warehouse_sim/lib/python3.10/site-packages/warehouse_sim-0.0.0-py3.10.egg-info\n'}
+[6.461940] (-) TimerEvent: {}
+[6.566882] (-) TimerEvent: {}
+[6.671679] (-) TimerEvent: {}
+[6.772533] (-) TimerEvent: {}
+[6.857638] (warehouse_sim) StdoutLine: {'line': b'running install_scripts\n'}
+[6.872721] (-) TimerEvent: {}
+[6.977407] (-) TimerEvent: {}
+[6.985974] (warehouse_sim) StdoutLine: {'line': b'Installing dataLogger script to /mnt/c/Users/lenovo/Desktop/warehouse/install/warehouse_sim/lib/warehouse_sim\n'}
+[7.014779] (warehouse_sim) StdoutLine: {'line': b'Installing env_node script to /mnt/c/Users/lenovo/Desktop/warehouse/install/warehouse_sim/lib/warehouse_sim\n'}
+[7.036937] (warehouse_sim) StdoutLine: {'line': b'Installing path_planner script to /mnt/c/Users/lenovo/Desktop/warehouse/install/warehouse_sim/lib/warehouse_sim\n'}
+[7.054557] (warehouse_sim) StdoutLine: {'line': b'Installing rl_env script to /mnt/c/Users/lenovo/Desktop/warehouse/install/warehouse_sim/lib/warehouse_sim\n'}
+[7.072248] (warehouse_sim) StdoutLine: {'line': b'Installing rl_trainer script to /mnt/c/Users/lenovo/Desktop/warehouse/install/warehouse_sim/lib/warehouse_sim\n'}
+[7.077863] (-) TimerEvent: {}
+[7.094006] (warehouse_sim) StdoutLine: {'line': b'Installing robot_node script to /mnt/c/Users/lenovo/Desktop/warehouse/install/warehouse_sim/lib/warehouse_sim\n'}
+[7.115817] (warehouse_sim) StdoutLine: {'line': b'Installing scheduler_node script to /mnt/c/Users/lenovo/Desktop/warehouse/install/warehouse_sim/lib/warehouse_sim\n'}
+[7.135848] (warehouse_sim) StdoutLine: {'line': b'Installing viewer_node script to /mnt/c/Users/lenovo/Desktop/warehouse/install/warehouse_sim/lib/warehouse_sim\n'}
+[7.153960] (warehouse_sim) StdoutLine: {'line': b'Installing warehouse_viewer script to /mnt/c/Users/lenovo/Desktop/warehouse/install/warehouse_sim/lib/warehouse_sim\n'}
+[7.179912] (-) TimerEvent: {}
+[7.180572] (warehouse_sim) StdoutLine: {'line': b"writing list of installed files to '/mnt/c/Users/lenovo/Desktop/warehouse/build/warehouse_sim/install.log'\n"}
+[7.223576] (warehouse_sim) CommandEnded: {'returncode': 0}
+[7.282469] (-) TimerEvent: {}
+[7.391077] (-) TimerEvent: {}
+[7.499668] (-) TimerEvent: {}
+[7.601585] (-) TimerEvent: {}
+[7.703076] (-) TimerEvent: {}
+[7.750032] (warehouse_sim) JobEnded: {'identifier': 'warehouse_sim', 'rc': 0}
+[7.766587] (-) EventReactorShutdown: {}

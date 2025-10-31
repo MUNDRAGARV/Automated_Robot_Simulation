@@ -1,0 +1,10 @@
+[console_scripts]
+dataLogger = warehouse_sim.dataLogger:main
+env_node = warehouse_sim.env_node:main
+path_planner = warehouse_sim.path_planner:main
+rl_env = warehouse_sim.rl_env:main
+rl_trainer = warehouse_sim.rl_trainer:main
+robot_node = warehouse_sim.robot_node:main
+scheduler_node = warehouse_sim.scheduler_node:main
+viewer_node = warehouse_sim.viewer_node:main
+warehouse_viewer = warehouse_sim.warehouse_viewer:main

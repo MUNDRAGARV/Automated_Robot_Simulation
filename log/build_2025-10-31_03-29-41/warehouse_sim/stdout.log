@@ -1,0 +1,44 @@
+running egg_info
+writing ../../build/warehouse_sim/warehouse_sim.egg-info/PKG-INFO
+writing dependency_links to ../../build/warehouse_sim/warehouse_sim.egg-info/dependency_links.txt
+writing entry points to ../../build/warehouse_sim/warehouse_sim.egg-info/entry_points.txt
+writing requirements to ../../build/warehouse_sim/warehouse_sim.egg-info/requires.txt
+writing top-level names to ../../build/warehouse_sim/warehouse_sim.egg-info/top_level.txt
+reading manifest file '../../build/warehouse_sim/warehouse_sim.egg-info/SOURCES.txt'
+writing manifest file '../../build/warehouse_sim/warehouse_sim.egg-info/SOURCES.txt'
+running build
+running build_py
+copying warehouse_sim/dataLogger.py -> /mnt/c/Users/lenovo/Desktop/warehouse/build/warehouse_sim/build/lib/warehouse_sim
+copying warehouse_sim/env_node.py -> /mnt/c/Users/lenovo/Desktop/warehouse/build/warehouse_sim/build/lib/warehouse_sim
+copying warehouse_sim/heuristic_agent.py -> /mnt/c/Users/lenovo/Desktop/warehouse/build/warehouse_sim/build/lib/warehouse_sim
+copying warehouse_sim/path_planner.py -> /mnt/c/Users/lenovo/Desktop/warehouse/build/warehouse_sim/build/lib/warehouse_sim
+copying warehouse_sim/rl_env.py -> /mnt/c/Users/lenovo/Desktop/warehouse/build/warehouse_sim/build/lib/warehouse_sim
+copying warehouse_sim/rl_trainer.py -> /mnt/c/Users/lenovo/Desktop/warehouse/build/warehouse_sim/build/lib/warehouse_sim
+copying warehouse_sim/robot_node.py -> /mnt/c/Users/lenovo/Desktop/warehouse/build/warehouse_sim/build/lib/warehouse_sim
+copying warehouse_sim/scheduler_node.py -> /mnt/c/Users/lenovo/Desktop/warehouse/build/warehouse_sim/build/lib/warehouse_sim
+copying warehouse_sim/utils.py -> /mnt/c/Users/lenovo/Desktop/warehouse/build/warehouse_sim/build/lib/warehouse_sim
+copying warehouse_sim/viewer_node.py -> /mnt/c/Users/lenovo/Desktop/warehouse/build/warehouse_sim/build/lib/warehouse_sim
+copying warehouse_sim/warehouse_viewer.py -> /mnt/c/Users/lenovo/Desktop/warehouse/build/warehouse_sim/build/lib/warehouse_sim
+copying warehouse_sim/__init__.py -> /mnt/c/Users/lenovo/Desktop/warehouse/build/warehouse_sim/build/lib/warehouse_sim
+running install
+running install_lib
+running install_data
+copying resource/warehouse_sim -> /mnt/c/Users/lenovo/Desktop/warehouse/install/warehouse_sim/share/ament_index/resource_index/packages
+copying package.xml -> /mnt/c/Users/lenovo/Desktop/warehouse/install/warehouse_sim/share/warehouse_sim
+copying launch/launch.py -> /mnt/c/Users/lenovo/Desktop/warehouse/install/warehouse_sim/share/warehouse_sim/launch
+copying launch/launch2.py -> /mnt/c/Users/lenovo/Desktop/warehouse/install/warehouse_sim/share/warehouse_sim/launch
+copying config/layout.json -> /mnt/c/Users/lenovo/Desktop/warehouse/install/warehouse_sim/share/warehouse_sim/config
+running install_egg_info
+removing '/mnt/c/Users/lenovo/Desktop/warehouse/install/warehouse_sim/lib/python3.10/site-packages/warehouse_sim-0.0.0-py3.10.egg-info' (and everything under it)
+Copying ../../build/warehouse_sim/warehouse_sim.egg-info to /mnt/c/Users/lenovo/Desktop/warehouse/install/warehouse_sim/lib/python3.10/site-packages/warehouse_sim-0.0.0-py3.10.egg-info
+running install_scripts
+Installing dataLogger script to /mnt/c/Users/lenovo/Desktop/warehouse/install/warehouse_sim/lib/warehouse_sim
+Installing env_node script to /mnt/c/Users/lenovo/Desktop/warehouse/install/warehouse_sim/lib/warehouse_sim
+Installing path_planner script to /mnt/c/Users/lenovo/Desktop/warehouse/install/warehouse_sim/lib/warehouse_sim
+Installing rl_env script to /mnt/c/Users/lenovo/Desktop/warehouse/install/warehouse_sim/lib/warehouse_sim
+Installing rl_trainer script to /mnt/c/Users/lenovo/Desktop/warehouse/install/warehouse_sim/lib/warehouse_sim
+Installing robot_node script to /mnt/c/Users/lenovo/Desktop/warehouse/install/warehouse_sim/lib/warehouse_sim
+Installing scheduler_node script to /mnt/c/Users/lenovo/Desktop/warehouse/install/warehouse_sim/lib/warehouse_sim
+Installing viewer_node script to /mnt/c/Users/lenovo/Desktop/warehouse/install/warehouse_sim/lib/warehouse_sim
+Installing warehouse_viewer script to /mnt/c/Users/lenovo/Desktop/warehouse/install/warehouse_sim/lib/warehouse_sim
+writing list of installed files to '/mnt/c/Users/lenovo/Desktop/warehouse/build/warehouse_sim/install.log'
